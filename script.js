@@ -528,14 +528,18 @@ function displayQuizQuestion() {
     });
 }
 
+
 function answerQuiz(selectedIndex) {
     if (!quizStarted || quizAnswered) return;
 
     const question = quizQuestions[quizIndex];
-    const buttons = $("quizOptions").querySelectorAll("button");
+    const options = $("quizOptions");
+    const buttons = options
+        ? options.querySelectorAll("button")
+        : [];
     const feedback = $("quizFeedback");
 
-    if (!question) return;
+    if (!question || !options) return;
 
     quizAnswered = true;
 
@@ -553,25 +557,22 @@ function answerQuiz(selectedIndex) {
 
     if (selectedIndex === question.answer) {
         quizScore++;
+    }
 
-        if (feedback) {
-            feedback.textContent =
-                "Correct! " + question.explanation;
-        }
-    } else {
-        if (feedback) {
-            feedback.textContent =
-                question.explanation;
-        }
+    if (feedback) {
+        feedback.textContent =
+            (selectedIndex === question.answer ? "Correct! " : "") +
+            question.explanation;
     }
 
     const score = $("quizScore");
-
     if (score) {
         score.textContent = "SCORE: " + quizScore;
     }
 
     setTimeout(() => {
+        if (!quizStarted) return;
+
         quizIndex++;
 
         if (quizIndex < quizQuestions.length) {
@@ -581,6 +582,7 @@ function answerQuiz(selectedIndex) {
         }
     }, 1600);
 }
+
 
 function finishQuiz() {
     quizStarted = false;
