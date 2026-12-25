@@ -1,13 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#10091d">
+
     <title>A Little World for Kousheki ❤️</title>
-    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="./style.css?v=3">
 </head>
+
 <body>
 
 <div class="stars"></div>
@@ -15,11 +17,19 @@
 
 <main class="website">
 
-    <!-- 01. WELCOME -->
+    <!-- 01. WELCOME / BLOW THE CANDLE -->
+
     <section class="screen active" id="welcomeScreen">
-        <div class="screen-content welcome-content">
+
+        <div class="screen-content">
+
             <p class="eyebrow">A MAGICAL BIRTHDAY EXPERIENCE</p>
-            <h1>A Little Wish<br>For <span>Kousheki</span></h1>
+
+            <h1>
+                A Little Wish<br>
+                For <span>Kousheki</span>
+            </h1>
+
             <p class="description">
                 Before we begin this little journey,
                 close your eyes, make a wish,
@@ -27,69 +37,106 @@
             </p>
 
             <div class="candle-scene">
+
                 <div class="birthday-cake">
                     <div class="cake-candle">
                         <div class="flame" id="candleFlame"></div>
                         <div class="candle-stick"></div>
                     </div>
+
                     <div class="cake-top"></div>
                     <div class="cake-middle"></div>
                     <div class="cake-bottom"></div>
                 </div>
+
             </div>
 
             <p id="candleStatus" class="small-text">
                 Make a wish and blow the candle 🕯️
             </p>
 
-            <button class="main-btn" id="blowButton" onclick="blowCandle()">
+            <button class="main-btn" id="blowButton"
+                    onclick="blowCandle()">
                 Blow the Candle ✨
             </button>
 
             <div id="candleSuccess" class="hidden-message">
                 <h3>Your wish is on its way! 💗</h3>
-                <button class="main-btn" onclick="showScreen('giftScreen')">
+
+                <button class="main-btn"
+                        onclick="showScreen('giftScreen')">
                     Enter Your Little World →
                 </button>
             </div>
 
-            <p class="creator-credit">A little world made with love by Harshitha</p>
+            <p class="creator-credit">
+                A little world made with love by Harshitha
+            </p>
+
         </div>
+
     </section>
 
+
     <!-- 02. GIFT -->
+
     <section class="screen" id="giftScreen">
+
         <div class="screen-content">
+
             <p class="eyebrow">SURPRISE NUMBER ONE</p>
+
             <h2>Something <span>Special</span></h2>
-            <p class="description">A little gift is waiting for you. Tap to unwrap it.</p>
+
+            <p class="description">
+                A little gift is waiting for you.
+                Tap to unwrap it.
+            </p>
 
             <div class="gift-area">
-                <div class="gift-box" id="giftBox" onclick="openGift()">
+
+                <div class="gift-box" id="giftBox"
+                     onclick="openGift()">
+
                     <div class="gift-lid"></div>
                     <div class="gift-ribbon"></div>
                     <div class="gift-body"></div>
+
                 </div>
+
             </div>
 
-            <p id="giftHint" class="small-text">Tap your gift box 🎁</p>
+            <p id="giftHint" class="small-text">
+                Tap your gift box 🎁
+            </p>
 
             <div id="giftMessage" class="hidden-message">
                 <h3>Let the adventure begin! 💗</h3>
-                <button class="main-btn" onclick="showScreen('puzzleScreen')">
+
+                <button class="main-btn"
+                        onclick="showScreen('puzzleScreen')">
                     Start the Games →
                 </button>
             </div>
+
         </div>
+
     </section>
 
+
     <!-- 03. PUZZLE GAME -->
+
     <section class="screen" id="puzzleScreen">
+
         <div class="screen-content">
+
             <p class="eyebrow">GAME 01 · THE PUZZLE</p>
+
             <h2>Piece by <span>Piece</span></h2>
+
             <p class="description">
-                Put all four pieces in the correct order to unlock your surprise.
+                Put all four pieces in the correct order
+                to unlock your surprise.
             </p>
 
             <div class="game-progress">
@@ -98,80 +145,157 @@
             </div>
 
             <div class="puzzle-board" id="puzzleBoard">
-                <button class="puzzle-piece" onclick="selectPiece(0)">♡</button>
-                <button class="puzzle-piece" onclick="selectPiece(1)">✦</button>
-                <button class="puzzle-piece" onclick="selectPiece(2)">♡</button>
-                <button class="puzzle-piece" onclick="selectPiece(3)">✧</button>
+
+                <button class="puzzle-piece"
+                        onclick="selectPiece(0)">♡</button>
+
+                <button class="puzzle-piece"
+                        onclick="selectPiece(1)">✦</button>
+
+                <button class="puzzle-piece"
+                        onclick="selectPiece(2)">♡</button>
+
+                <button class="puzzle-piece"
+                        onclick="selectPiece(3)">✧</button>
+
             </div>
 
             <p id="puzzleStatus" class="puzzle-status">
                 Tap the pieces in order: 1, 2, 3, 4.
             </p>
 
-            <button class="secondary-btn" onclick="resetPuzzle()">↻ Try Again</button>
+            <button class="secondary-btn"
+                    onclick="resetPuzzle()">
+                ↻ Try Again
+            </button>
 
             <div id="puzzleWin" class="hidden-message">
+
                 <h3>Puzzle Completed! 🎉</h3>
+
                 <p>You found all the pieces.</p>
-                <button class="main-btn" onclick="showScreen('memoryGameScreen')">
+
+                <button class="main-btn"
+                        onclick="showScreen('memoryGameScreen')">
                     Next Game →
                 </button>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- 04. MEMORY MATCH -->
+
+    <!-- 04. MEMORY MATCH GAME -->
+
     <section class="screen" id="memoryGameScreen">
+
         <div class="screen-content">
+
             <p class="eyebrow">GAME 02 · MEMORY MATCH</p>
+
             <h2>Test Your <span>Memory</span></h2>
+
             <p class="description">
-                Find the matching pairs. Let's see how good your memory is!
+                Find the matching pairs.
+                Let's see how good your memory is!
             </p>
 
             <div class="game-stats">
-                <div><span>Moves</span><strong id="memoryMoves">0</strong></div>
-                <div><span>Matches</span><strong id="memoryMatches">0 / 6</strong></div>
+
+                <div>
+                    <span>Moves</span>
+                    <strong id="memoryMoves">0</strong>
+                </div>
+
+                <div>
+                    <span>Matches</span>
+                    <strong id="memoryMatches">0 / 6</strong>
+                </div>
+
             </div>
 
             <div class="memory-game-grid" id="memoryGameGrid">
-                <button class="memory-tile" data-card="0" onclick="flipMemoryCard(0)">?</button>
-                <button class="memory-tile" data-card="1" onclick="flipMemoryCard(1)">?</button>
-                <button class="memory-tile" data-card="2" onclick="flipMemoryCard(2)">?</button>
-                <button class="memory-tile" data-card="3" onclick="flipMemoryCard(3)">?</button>
-                <button class="memory-tile" data-card="4" onclick="flipMemoryCard(4)">?</button>
-                <button class="memory-tile" data-card="5" onclick="flipMemoryCard(5)">?</button>
-                <button class="memory-tile" data-card="6" onclick="flipMemoryCard(6)">?</button>
-                <button class="memory-tile" data-card="7" onclick="flipMemoryCard(7)">?</button>
-                <button class="memory-tile" data-card="8" onclick="flipMemoryCard(8)">?</button>
-                <button class="memory-tile" data-card="9" onclick="flipMemoryCard(9)">?</button>
-                <button class="memory-tile" data-card="10" onclick="flipMemoryCard(10)">?</button>
-                <button class="memory-tile" data-card="11" onclick="flipMemoryCard(11)">?</button>
+
+                <button class="memory-tile" data-card="0"
+                        onclick="flipMemoryCard(0)">?</button>
+
+                <button class="memory-tile" data-card="1"
+                        onclick="flipMemoryCard(1)">?</button>
+
+                <button class="memory-tile" data-card="2"
+                        onclick="flipMemoryCard(2)">?</button>
+
+                <button class="memory-tile" data-card="3"
+                        onclick="flipMemoryCard(3)">?</button>
+
+                <button class="memory-tile" data-card="4"
+                        onclick="flipMemoryCard(4)">?</button>
+
+                <button class="memory-tile" data-card="5"
+                        onclick="flipMemoryCard(5)">?</button>
+
+                <button class="memory-tile" data-card="6"
+                        onclick="flipMemoryCard(6)">?</button>
+
+                <button class="memory-tile" data-card="7"
+                        onclick="flipMemoryCard(7)">?</button>
+
+                <button class="memory-tile" data-card="8"
+                        onclick="flipMemoryCard(8)">?</button>
+
+                <button class="memory-tile" data-card="9"
+                        onclick="flipMemoryCard(9)">?</button>
+
+                <button class="memory-tile" data-card="10"
+                        onclick="flipMemoryCard(10)">?</button>
+
+                <button class="memory-tile" data-card="11"
+                        onclick="flipMemoryCard(11)">?</button>
+
             </div>
 
             <p id="memoryGameStatus" class="puzzle-status">
                 Find all six matching pairs.
             </p>
 
-            <button class="secondary-btn" onclick="resetMemoryGame()">↻ Restart Game</button>
+            <button class="secondary-btn"
+                    onclick="resetMemoryGame()">
+                ↻ Restart Game
+            </button>
 
             <div id="memoryGameWin" class="hidden-message">
+
                 <h3>Perfect Memory! 🧠</h3>
+
                 <p>You matched all the pairs!</p>
-                <button class="main-btn" onclick="showScreen('quizScreen')">
+
+                <button class="main-btn"
+                        onclick="showScreen('quizScreen')">
                     Take the Friendship Quiz →
                 </button>
+
             </div>
+
         </div>
+
     </section>
 
+
     <!-- 05. FRIENDSHIP QUIZ -->
+
     <section class="screen" id="quizScreen">
+
         <div class="screen-content">
+
             <p class="eyebrow">GAME 03 · FRIENDSHIP QUIZ</p>
+
             <h2>How Much Do You <span>Remember?</span></h2>
+
             <p class="description">
-                A few questions about the memories and little details of your friendship.
+                A few questions about the memories
+                and little details of your friendship.
             </p>
 
             <div class="quiz-progress">
@@ -180,37 +304,66 @@
             </div>
 
             <div class="quiz-card" id="quizCard">
-                <h3 id="quizQuestion">Ready for the quiz?</h3>
+
+                <h3 id="quizQuestion">
+                    Ready for the quiz?
+                </h3>
+
                 <div id="quizOptions" class="quiz-options">
-                    <button type="button" onclick="startQuiz()">Start Quiz</button>
+
+                    <button onclick="answerQuiz(0)">Start</button>
+
                 </div>
+
                 <p id="quizFeedback" class="quiz-feedback"></p>
+
             </div>
 
             <div id="quizResult" class="hidden-message">
+
                 <h3 id="quizResultTitle">Quiz Completed!</h3>
+
                 <p id="quizResultText"></p>
-                <button class="secondary-btn" onclick="restartQuiz()">↻ Play Again</button>
-                <button class="main-btn" onclick="showScreen('memoryScreen')">
+
+                <button class="secondary-btn"
+                        onclick="restartQuiz()">
+                    ↻ Play Again
+                </button>
+
+                <button class="main-btn"
+                        onclick="showScreen('memoryScreen')">
                     Continue to Memories →
                 </button>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- 06. MEMORY WALL -->
+
+    <!-- 06. PHOTO MEMORY WALL -->
+
     <section class="screen" id="memoryScreen">
+
         <div class="screen-content">
+
             <p class="eyebrow">A COLLECTION OF LITTLE MOMENTS</p>
+
             <h2>Our <span>Memories</span></h2>
+
             <p class="description">
-                Every photograph holds a moment. Every moment has a story.
+                Every photograph holds a moment.
+                Every moment has a story.
             </p>
 
             <div class="memory-grid">
+
                 <div class="memory-card">
-                    <img src="images/chapter1.jpeg" alt="School memory"
+                    <img src="images/memory1.jpg"
+                         alt="School memory"
                          onerror="this.style.display='none'">
+
                     <div class="memory-caption">
                         <h3>School Days</h3>
                         <p>Where the memories began.</p>
@@ -218,8 +371,10 @@
                 </div>
 
                 <div class="memory-card">
-                    <img src="images/chapter2.jpeg" alt="11th standard memory"
+                    <img src="images/memory2.jpg"
+                         alt="Friendship memory"
                          onerror="this.style.display='none'">
+
                     <div class="memory-caption">
                         <h3>Our 11th Standard</h3>
                         <p>A special chapter of friendship.</p>
@@ -227,8 +382,10 @@
                 </div>
 
                 <div class="memory-card">
-                    <img src="images/chapter3.jpeg" alt="Special memory"
+                    <img src="images/memory3.jpg"
+                         alt="Special memory"
                          onerror="this.style.display='none'">
+
                     <div class="memory-caption">
                         <h3>Little Moments</h3>
                         <p>Some memories never fade.</p>
@@ -236,255 +393,354 @@
                 </div>
 
                 <div class="memory-card">
-                    <img src="images/chapter4.jpeg" alt="A new beginning"
+                    <img src="images/memory4.jpg"
+                         alt="Family memory"
                          onerror="this.style.display='none'">
+
                     <div class="memory-caption">
-                        <h3>New Beginnings</h3>
-                        <p>Life keeps turning its pages.</p>
+                        <h3>New Memories</h3>
+                        <p>More reasons to smile.</p>
                     </div>
                 </div>
+
             </div>
 
-            <button class="main-btn" onclick="showScreen('birthdayGalleryScreen')">
-                See the First Birthday Gallery →
-            </button>
-        </div>
-    </section>
-
-    <!-- 07. FIRST BIRTHDAY PHOTO GALLERY -->
-    <section class="screen" id="birthdayGalleryScreen">
-        <div class="screen-content">
-            <p class="eyebrow">A VERY SPECIAL LITTLE MILESTONE</p>
-            <h2>One Year of <span>Little Wonders</span></h2>
-            <p class="description">
-                One whole year of tiny smiles, precious moments
-                and memories worth keeping forever. 🎂
-            </p>
-
-            <div class="memory-grid birthday-gallery">
-                <div class="memory-card">
-                    <img src="images/birthday1.jpeg" alt="First birthday celebration photo"
-                         onerror="this.closest('.memory-card').style.display='none'">
-                    <div class="memory-caption">
-                        <h3>A Little Celebration</h3>
-                        <p>A day filled with love and happiness.</p>
-                    </div>
-                </div>
-
-                <div class="memory-card">
-                    <img src="images/birthday2.jpeg" alt="First birthday special moment"
-                         onerror="this.closest('.memory-card').style.display='none'">
-                    <div class="memory-caption">
-                        <h3>Sweet Memories</h3>
-                        <p>Little moments, big happiness.</p>
-                    </div>
-                </div>
-
-                <div class="memory-card">
-                    <img src="images/birthday3.jpeg" alt="First birthday family moment"
-                         onerror="this.closest('.memory-card').style.display='none'">
-                    <div class="memory-caption">
-                        <h3>Surrounded by Love</h3>
-                        <p>A beautiful day with loved ones.</p>
-                    </div>
-                </div>
-
-                <div class="memory-card">
-                    <img src="images/birthday4.jpeg" alt="First birthday cake photo"
-                         onerror="this.closest('.memory-card').style.display='none'">
-                    <div class="memory-caption">
-                        <h3>One Sweet Year</h3>
-                        <p>Here's to many more beautiful milestones.</p>
-                    </div>
-                </div>
-            </div>
-
-            <p class="small-text">
-                Add your four celebration photos to the images folder
-                and name them birthday1.jpeg, birthday2.jpeg,
-                birthday3.jpeg and birthday4.jpeg.
-            </p>
-
-            <button class="main-btn" onclick="showScreen('secretScreen')">
+            <button class="main-btn"
+                    onclick="showScreen('secretScreen')">
                 Discover Your Secret Messages →
             </button>
+
         </div>
+
     </section>
 
-    <!-- 08. SECRET ENVELOPES -->
+
+    <!-- 07. SECRET ENVELOPES -->
+
     <section class="screen" id="secretScreen">
+
         <div class="screen-content">
+
             <p class="eyebrow">HIDDEN WITH LOVE</p>
+
             <h2>Secret <span>Messages</span></h2>
+
             <p class="description">
-                Three little envelopes are waiting. Open them one by one.
+                Three little envelopes are waiting.
+                Open them one by one.
             </p>
 
             <div class="envelope-grid">
-                <button class="envelope" onclick="openEnvelope(0)">
-                    <span>💌</span><p>A Reminder</p>
+
+                <button class="envelope"
+                        onclick="openEnvelope(0)">
+                    <span>💌</span>
+                    <p>A Reminder</p>
                 </button>
-                <button class="envelope" onclick="openEnvelope(1)">
-                    <span>💌</span><p>A Wish</p>
+
+                <button class="envelope"
+                        onclick="openEnvelope(1)">
+                    <span>💌</span>
+                    <p>A Wish</p>
                 </button>
-                <button class="envelope" onclick="openEnvelope(2)">
-                    <span>💌</span><p>From Me</p>
+
+                <button class="envelope"
+                        onclick="openEnvelope(2)">
+                    <span>💌</span>
+                    <p>From Me</p>
                 </button>
+
             </div>
 
             <div id="envelopeMessage" class="message-modal">
+
                 <div class="message-box">
-                    <button class="close-btn" onclick="closeEnvelope()">×</button>
+
+                    <button class="close-btn"
+                            onclick="closeEnvelope()">×</button>
+
                     <div id="envelopeText"></div>
+
                 </div>
+
             </div>
 
-            <button class="main-btn" onclick="showScreen('storyScreen')">
+            <button class="main-btn"
+                    onclick="showScreen('storyScreen')">
                 Enter Your Story →
             </button>
+
         </div>
+
     </section>
 
-    <!-- 09. SEVEN CHAPTER STORY -->
+
+    <!-- 08. SEVEN CHAPTER STORY -->
+
     <section class="screen" id="storyScreen">
+
         <div class="screen-content">
+
             <p class="eyebrow">SEVEN CHAPTERS · ONE BEAUTIFUL JOURNEY</p>
+
             <h2>Your Life, Your <span>Story</span></h2>
+
             <p class="description">
-                Not every chapter is easy. But every chapter is a part of who you are.
+                Not every chapter is easy.
+                But every chapter is a part of who you are.
             </p>
 
             <div class="chapter-list">
+
                 <button class="chapter-card" onclick="openChapter(0)">
-                    <span>01</span><div><h3>The Little Topper</h3><p>The beginning of her journey</p></div><span>→</span>
+                    <span>01</span>
+                    <div>
+                        <h3>The Little Topper</h3>
+                        <p>The beginning of her journey</p>
+                    </div>
+                    <span>→</span>
                 </button>
+
                 <button class="chapter-card" onclick="openChapter(1)">
-                    <span>02</span><div><h3>Our 11th Standard</h3><p>A friendship to remember</p></div><span>→</span>
+                    <span>02</span>
+                    <div>
+                        <h3>Our 11th Standard</h3>
+                        <p>A friendship to remember</p>
+                    </div>
+                    <span>→</span>
                 </button>
+
                 <button class="chapter-card" onclick="openChapter(2)">
-                    <span>03</span><div><h3>A Chapter Called Love</h3><p>Feelings and experiences</p></div><span>→</span>
+                    <span>03</span>
+                    <div>
+                        <h3>A Chapter Called Love</h3>
+                        <p>Feelings and experiences</p>
+                    </div>
+                    <span>→</span>
                 </button>
+
                 <button class="chapter-card" onclick="openChapter(3)">
-                    <span>04</span><div><h3>A New Beginning</h3><p>Life takes a new direction</p></div><span>→</span>
+                    <span>04</span>
+                    <div>
+                        <h3>A New Beginning</h3>
+                        <p>Life takes a new direction</p>
+                    </div>
+                    <span>→</span>
                 </button>
+
                 <button class="chapter-card" onclick="openChapter(4)">
-                    <span>05</span><div><h3>Learning to Forgive Herself</h3><p>Making peace with the past</p></div><span>→</span>
+                    <span>05</span>
+                    <div>
+                        <h3>Learning to Forgive Herself</h3>
+                        <p>Making peace with the past</p>
+                    </div>
+                    <span>→</span>
                 </button>
+
                 <button class="chapter-card" onclick="openChapter(5)">
-                    <span>06</span><div><h3>A Love Called Family</h3><p>A beautiful new chapter</p></div><span>→</span>
+                    <span>06</span>
+                    <div>
+                        <h3>A Love Called Family</h3>
+                        <p>A beautiful new chapter</p>
+                    </div>
+                    <span>→</span>
                 </button>
+
                 <button class="chapter-card" onclick="openChapter(6)">
-                    <span>07</span><div><h3>A Beautiful Bond</h3><p>The story is still being written</p></div><span>→</span>
+                    <span>07</span>
+                    <div>
+                        <h3>A Beautiful Bond</h3>
+                        <p>The story is still being written</p>
+                    </div>
+                    <span>→</span>
                 </button>
+
             </div>
 
             <div id="chapterModal" class="chapter-modal">
+
                 <div class="chapter-content">
-                    <button class="close-btn" onclick="closeChapter()">×</button>
+
+                    <button class="close-btn"
+                            onclick="closeChapter()">×</button>
+
                     <p id="chapterNumber" class="eyebrow"></p>
+
                     <h2 id="chapterTitle"></h2>
-                    <img id="chapterImage" src="" alt="Chapter photograph">
+
+                    <img id="chapterImage"
+                         src=""
+                         alt="Chapter photograph">
+
                     <div id="chapterStory" class="chapter-story"></div>
+
                     <div class="chapter-navigation">
-                        <button id="prevChapter" class="secondary-btn"
-                                onclick="changeChapter(-1)">← Previous</button>
-                        <button id="nextChapter" class="main-btn"
-                                onclick="changeChapter(1)">Next Chapter →</button>
+
+                        <button id="prevChapter"
+                                class="secondary-btn"
+                                onclick="changeChapter(-1)">
+                            ← Previous
+                        </button>
+
+                        <button id="nextChapter"
+                                class="main-btn"
+                                onclick="changeChapter(1)">
+                            Next Chapter →
+                        </button>
+
                     </div>
+
                 </div>
+
             </div>
 
-            <button class="main-btn" onclick="showScreen('wishScreen')">
+            <button class="main-btn"
+                    onclick="showScreen('wishScreen')">
                 Visit the Wish Garden →
             </button>
+
         </div>
+
     </section>
 
-    <!-- 10. WISH GARDEN -->
+
+    <!-- 09. WISH GARDEN -->
+
     <section class="screen" id="wishScreen">
+
         <div class="screen-content">
+
             <p class="eyebrow">A LITTLE MAGIC FOR YOUR FUTURE</p>
+
             <h2>The Wish <span>Garden</span></h2>
-            <p class="description">Tap each glowing star to discover a little wish.</p>
+
+            <p class="description">
+                Tap each glowing star to discover a little wish.
+            </p>
 
             <div class="wish-stars">
+
                 <button onclick="showWish(0)">✦</button>
                 <button onclick="showWish(1)">✧</button>
                 <button onclick="showWish(2)">★</button>
                 <button onclick="showWish(3)">✦</button>
                 <button onclick="showWish(4)">✧</button>
+
             </div>
 
             <div id="wishMessage" class="wish-message">
                 Your wishes are waiting here. ✨
             </div>
 
-            <button class="main-btn" onclick="showScreen('letterScreen')">
+            <button class="main-btn"
+                    onclick="showScreen('letterScreen')">
                 Read Your Letter →
             </button>
+
         </div>
+
     </section>
 
-    <!-- 11. PERSONAL LETTER -->
-    <section class="screen" id="letterScreen">
-        <div class="screen-content">
-            <p class="eyebrow">A LETTER FROM MY HEART</p>
-            <h2>Just For <span>You</span></h2>
-            <p class="description">Some feelings deserve their own little letter.</p>
 
-            <div class="letter-envelope" id="letterEnvelope" onclick="openLetter()">
+    <!-- 10. PERSONAL LETTER -->
+
+    <section class="screen" id="letterScreen">
+
+        <div class="screen-content">
+
+            <p class="eyebrow">A LETTER FROM MY HEART</p>
+
+            <h2>Just For <span>You</span></h2>
+
+            <p class="description">
+                Some feelings deserve their own little letter.
+            </p>
+
+            <div class="letter-envelope"
+                 id="letterEnvelope"
+                 onclick="openLetter()">
+
                 <div class="letter-flap"></div>
                 <div class="letter-paper">💌</div>
+
             </div>
 
             <p class="small-text">Tap to open your letter.</p>
 
             <div id="letterContent" class="letter-content">
+
                 <h3>Dear Kousheki, ❤️</h3>
+
                 <p>
                     Some people enter our lives and leave behind
                     memories that time can never erase.
                     You are one of those people in my life.
                 </p>
+
                 <p>
                     I still remember our 11th standard days.
                     The little conversations, the moments we shared,
                     and the friendship that made those days special.
                 </p>
+
                 <p>
                     Life took us through different paths,
                     and so many things changed along the way.
                     But I will always be thankful for the memories
                     we created.
                 </p>
+
                 <p>
                     On your birthday, I wish you peace in your heart,
                     strength for every challenge, happiness in
                     every little moment, and countless reasons
                     to smile.
                 </p>
+
                 <p>
                     Never forget how precious you are.
                     Be kind to yourself, believe in your journey,
                     and always give yourself the happiness you deserve.
                 </p>
-                <p>Happy Birthday, Kousheki! ❤️</p>
-                <p class="letter-signature">With love,<br>Harshitha</p>
+
+                <p>
+                    Happy Birthday, Kousheki! ❤️
+                </p>
+
+                <p class="letter-signature">
+                    With love,<br>
+                    Harshitha
+                </p>
+
             </div>
 
-            <button class="main-btn" onclick="celebrate()">
+            <button class="main-btn"
+                    onclick="celebrate()">
                 Enter the Grand Finale 🎂
             </button>
+
         </div>
+
     </section>
 
-    <!-- 12. GRAND FINALE -->
+
+    <!-- 11. GRAND FINALE -->
+
     <section class="screen" id="finalScreen">
+
         <div class="screen-content finale-content">
+
             <p class="eyebrow">A DAY MADE JUST FOR YOU</p>
-            <h1>Happy Birthday,<br><span>Kousheki!</span></h1>
+
+            <h1>
+                Happy Birthday,<br>
+                <span>Kousheki!</span>
+            </h1>
+
             <div class="final-cake">🎂</div>
+
             <h2>Keep <span>Shining!</span></h2>
+
             <p class="description">
                 May this new year of your life bring beautiful
                 beginnings, peaceful days, unforgettable memories
@@ -492,23 +748,37 @@
             </p>
 
             <div id="celebrationMessage">
+
                 <h3>Keep Smiling. Keep Shining. ❤️</h3>
-                <p>Your story is beautiful. And the best chapters are still waiting.</p>
+
+                <p>
+                    Your story is beautiful.
+                    And the best chapters are still waiting.
+                </p>
+
             </div>
 
-            <button class="main-btn" onclick="createConfetti(120)">
+            <button class="main-btn"
+                    onclick="createConfetti(120)">
                 Celebrate Again! 🎉
             </button>
-            <button class="secondary-btn" onclick="replayWebsite()">
+
+            <button class="secondary-btn"
+                    onclick="replayWebsite()">
                 ↻ Replay From Beginning
             </button>
 
-            <p class="creator-credit">Made with love by Harshitha ❤️</p>
+            <p class="creator-credit">
+                Made with love by Harshitha ❤️
+            </p>
+
         </div>
+
     </section>
 
 </main>
 
-<script src="./script.js?v=2" defer></script>
+<script src="./script.js?v=3" defer></script>
+
 </body>
 </html>

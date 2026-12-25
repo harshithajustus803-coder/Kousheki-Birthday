@@ -687,7 +687,7 @@ const chapters = [
     {
         number: "CHAPTER 01",
         title: "The Little Topper",
-        image: "images/WhatsApp Image 2026-12-25 at 06.24.39.jpeg",
+        image: "images/chapter1.jpg",
 
         story: `Every story has a beginning. Yours begins in those school days, when you were known as the little topper.
 
@@ -705,7 +705,7 @@ This was only the beginning. ❤️`
     {
         number: "CHAPTER 02",
         title: "Our 11th Standard",
-        image: "images/WhatsApp Image 2026-12-25 at 06.24.38 (1).jpeg",
+        image: "images/chapter2.jpg",
 
         story: `Some school years become special not because of what we studied, but because of the people who became part of our everyday lives.
 
@@ -727,7 +727,8 @@ Our 11th standard chapter. Our little friendship story. ❤️`
     {
         number: "CHAPTER 03",
         title: "A Chapter Called Love",
-        image:"images/WhatsApp Image 2026-12-25 at 06.24.38 (2).jpeg",
+        image: "images/chapter3.jpg",
+
         story: `Life does not always follow the plans that other people imagine for us.
 
 Sometimes, feelings arrive quietly. Sometimes, a person becomes important to our heart before we fully understand what that feeling means.
@@ -748,7 +749,7 @@ This one is simply a part of your journey, not the whole definition of who you a
     {
         number: "CHAPTER 04",
         title: "A New Beginning",
-        image: "images/WhatsApp Image 2026-12-25 at 06.24.38 (3).jpeg",
+        image: "images/chapter4.jpg",
 
         story: `As time moved forward, life brought you to another important turning point.
 
@@ -770,7 +771,7 @@ Your journey did not end with one change. It simply turned a new page. ❤️`
     {
         number: "CHAPTER 05",
         title: "Learning to Forgive Herself",
-        image:"images/WhatsApp Image 2026-12-25 at 06.24.38.jpeg",
+        image: "images/chapter5.jpg",
 
         story: `There are some thoughts that become heavier when the world becomes quiet.
 
@@ -810,7 +811,8 @@ Please be gentle with your heart. ❤️`
     {
         number: "CHAPTER 06",
         title: "A Love Called Family",
-        image: "images/WhatsApp Image 2026-12-25 at 06.36.44.jpeg",
+        image: "images/chapter6.jpg",
+
         story: `And then life brought another beautiful chapter into your world.
 
 The arrival of your little one introduced a kind of love that is difficult to describe with words.
@@ -837,7 +839,7 @@ This chapter is still unfolding, and it is already filled with so much meaning. 
     {
         number: "CHAPTER 07",
         title: "A Beautiful Bond",
-        image: "images/WhatsApp Image 2026-12-25 at 06.24.37.jpeg",
+        image: "images/chapter7.jpg",
 
         story: `And here we are, at the seventh chapter.
 
