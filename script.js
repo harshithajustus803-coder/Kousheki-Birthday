@@ -1204,8 +1204,3 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
 });
-// STORY DIRECT PREVIEW
-document.addEventListener("DOMContentLoaded", function () {
-    showScreen("storyScreen");
-    openChapter(0);
-});
